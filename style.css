@@ -1,0 +1,1083 @@
+/* ==========================================================
+   STYLE GUIDE – GROUP F
+   - Use the Tab key for indentation
+   - Only write code inside your own part
+   - Use the hex codes from the style guide document
+   - Ask the group before editing the COMMON part
+   ========================================================== */
+
+
+/* ==========================================================
+   COMMON – header, footer, body
+   ========================================================== */
+body {
+   font-family: 'Lora', serif;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+}
+
+main {
+   flex: 1;
+}
+
+nav {
+   background-color: #0B0B0B;
+}
+
+.navbar-brand {
+   font-family: 'Fredoka', sans-serif;
+   color: #A0DB7A !important;
+}
+
+.nav-link {
+   font-family: 'Fredoka', sans-serif;
+   color: #FFFFFF !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+   color: #FBCED7 !important;
+}
+
+footer {
+   background-color: #0B0B0B;
+   color: #FFFFFF;
+   padding: 15px 0;
+}
+
+
+/* ========== END COMMON ========== */
+
+
+/* ==========================================================
+   MANSOOR
+   ========================================================== */
+/* ==================================
+   SHARED STYLES - Mansoor
+   ================================== */
+
+/* Colours: Black #0B0B0B, Green #A0DB7A, Pale Green #EFFCD9,
+   Light Pink #FBCED7, Rose Pink #F79AAE, White #FFFFFF, Dark Grey #1E1E1E */
+
+/* General styling */
+
+body {
+    background-color: #FFFFFF;
+    color: #1E1E1E;
+    font-family: 'Lora', serif;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+    color: #1E1E1E;
+}
+
+p, a, button, footer {
+    font-family: 'Lora', serif;
+    color: #1E1E1E;
+}
+
+/* Header and Navigation */
+
+header {
+    background-color: #0B0B0B;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    font-family: 'Fredoka', sans-serif;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #A0DB7A;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+/* Hamburger button (only shown on mobile) */
+
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    border-radius: 0;
+    color: white;
+    font-size: 30px;
+    padding: 0;
+}
+
+.menu-button:hover {
+    background: none;
+    transform: none;
+}
+
+/* Page Heading */
+
+.hero {
+    background-color: #F79AAE;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    background-color: white;
+    border: 2px solid #1E1E1E;
+    border-radius: 6px;
+    padding: 10px 30px;
+    margin: 0;
+    font-size: 2rem;
+    display: inline-block;
+}
+
+/* Buttons */
+
+button {
+    background-color: #A0DB7A;
+    border: 2px solid #1E1E1E;
+    border-radius: 30px;
+    padding: 10px 28px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #EFFCD9;
+}
+
+/* Footer */
+
+footer {
+    background-color: #0B0B0B;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer a, footer p {
+    color: white;
+    margin: 0;
+}
+
+/* ==================================
+   CALCULATOR PAGE - Mansoor
+   ================================== */
+
+/* Space around the two columns (Bootstrap row and col-md-6 do the layout) */
+
+.calc-layout {
+    padding-top: 35px;
+    padding-bottom: 50px;
+}
+
+/* Calculator boxes */
+
+.card {
+    background-color: #EFFCD9;
+    border: 2px solid #1E1E1E;
+    border-radius: 8px;
+    box-shadow: 5px 5px 0 #F79AAE;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.card-title {
+    background-color: #A0DB7A;
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+/* Form inputs */
+
+.card label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 4px;
+}
+
+.card input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #1E1E1E;
+    border-radius: 6px;
+    background-color: white;
+    font-family: 'Lora', serif;
+    font-size: 16px;
+}
+
+.card input:focus {
+    outline: 3px solid #A0DB7A;
+}
+
+/* Input with a validation error (added by JavaScript) */
+
+.card input.error {
+    background-color: #FBCED7;
+    border-color: #F79AAE;
+}
+
+/* Calculate and Reset buttons */
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+/* Validation message (hidden when empty) */
+
+.message {
+    background-color: #FBCED7;
+    border: 2px solid #1E1E1E;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 15px 0 0 0;
+}
+
+.message:empty {
+    display: none;
+}
+
+/* Results section */
+
+.result-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: center;
+}
+
+.chart-circle {
+    width: 150px;
+    height: 150px;
+    background-color: #FBCED7;
+    border: 2px solid #1E1E1E;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.result-text {
+    flex: 1;
+    min-width: 180px;
+}
+
+.result-text h3 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.total {
+    background-color: #A0DB7A;
+    border-radius: 6px;
+    padding: 2px 14px;
+    font-size: 26px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 0 0 10px 0;
+}
+
+/* Result list with coloured dots (same colours as the chart) */
+
+.breakdown {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px 0;
+    font-size: 14px;
+}
+
+.breakdown li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 3px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid #1E1E1E;
+}
+
+.dot1 { background-color: #A0DB7A; }
+.dot2 { background-color: #F79AAE; }
+.dot3 { background-color: #FBCED7; }
+.dot4 { background-color: #1E1E1E; }
+.dot5 { background-color: #FFFFFF; }
+
+/* Calculator tips */
+
+.tips-title {
+    display: inline-block;
+    min-width: 200px;
+    margin-bottom: 12px;
+}
+
+.tip {
+    background-color: #FBCED7;
+    border: 2px solid #1E1E1E;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tip p {
+    margin: 0;
+}
+
+.tip-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #A0DB7A;
+    border: 2px solid #1E1E1E;
+}
+
+/* ========== END CALCULATOR PAGE - Mansoor ========== */
+
+/* ==================================
+   CHALLENGES PAGE - Mansoor
+   ================================== */
+
+/* Space around the page (Bootstrap row and col classes do the grid) */
+
+.challenge-area {
+    padding-top: 10px;
+    padding-bottom: 50px;
+}
+
+/* Filter buttons */
+
+.filters {
+    padding: 25px 0 20px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    background-color: white;
+    padding: 8px 28px;
+}
+
+.filters button.selected {
+    background-color: #A0DB7A;
+}
+
+/* Progress tracker */
+
+.tracker {
+    background-color: #EFFCD9;
+    border: 2px solid #1E1E1E;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 30px;
+}
+
+.tracker h2 {
+    font-size: 1.25rem;
+}
+
+.tracker p {
+    margin: 0 0 5px 0;
+}
+
+.meter {
+    background-color: white;
+    border: 2px solid #1E1E1E;
+    border-radius: 10px;
+    height: 20px;
+    overflow: hidden;
+    margin: 10px 0 15px 0;
+}
+
+.meter-fill {
+    background-color: #A0DB7A;
+    height: 100%;
+    width: 0%;
+}
+
+/* Individual challenge card */
+
+.challenge-card {
+    background-color: #EFFCD9;
+    border: 2px solid #1E1E1E;
+    border-radius: 8px;
+    box-shadow: 5px 5px 0 #F79AAE;
+    padding: 15px;
+    height: 100%;
+}
+
+.challenge-card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+/* Placeholder for future images */
+
+.challenge-image {
+    background-color: #FBCED7;
+    border: 2px solid #1E1E1E;
+    border-radius: 4px;
+    height: 100px;
+    margin-bottom: 12px;
+}
+
+/* Points badge */
+
+.points {
+    background-color: #FBCED7;
+    border: 2px solid #1E1E1E;
+    border-radius: 20px;
+    padding: 2px 14px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.challenge-card p {
+    margin-bottom: 15px;
+}
+
+/* "Mark as complete" checkbox (shows after pressing Join) */
+
+.check-row {
+    display: none;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.check-row input {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.joined .check-row {
+    display: block;
+}
+
+.joined .join-button {
+    background-color: white;
+}
+
+/* Finished challenge turns green */
+
+.done .challenge-card {
+    background-color: #A0DB7A;
+}
+
+/* ========== END CHALLENGES PAGE - Mansoor ========== */
+
+/* ==================================
+   MOBILE LAYOUT
+   ================================== */
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.open {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 0 5px 0;
+    }
+
+    .hero {
+        padding: 30px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+        padding: 8px 22px;
+    }
+
+    .chart-circle {
+        width: 110px;
+        height: 110px;
+    }
+
+    .filters .desktop-only {
+        display: none;
+    }
+
+    footer {
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+}
+
+body:has(.challenge-area) .hero,
+body:has(.calc-layout) .hero {
+    height: 130px;
+    padding: 40px 20px;
+}
+
+/* ========== END MANSOOR ========== */
+
+
+/* ==========================================================
+   IQRAM
+   ========================================================== */
+/* Space around each section */
+section {
+	padding: 40px 0;
+}
+
+/* ---------- Home: hero section (laptop view) ---------- */
+/* Hero box: video sits behind the text */
+.hero {
+	position: relative;
+	height: 560px;
+	padding: 0;
+	overflow: hidden;
+}
+
+/* Video fills the whole hero */
+.hero-video {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* Dark layer on top of the video */
+.hero-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: #0B0B0B;
+	opacity: 0.55;
+}
+
+/* Text sits above the video and the dark layer */
+.hero-text {
+	position: relative;
+	padding-top: 100px;
+}
+
+/* Small pink label */
+.hero-badge {
+	background-color: #FBCED7;
+	color: #0B0B0B;
+	font-family: 'Fredoka', sans-serif;
+	font-size: 14px;
+	padding: 6px 14px;
+	border-radius: 50px;
+}
+
+.hero-text h1 {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 64px;
+	color: #FFFFFF;
+	max-width: 640px;
+	margin: 20px 0 16px;
+}
+
+.hero-text p {
+	font-size: 19px;
+	color: #F2F2F2;
+	max-width: 540px;
+	margin-bottom: 30px;
+}
+
+/* Green Get Started button */
+.hero-btn {
+	background-color: #A0DB7A;
+	color: #0B0B0B;
+	font-family: 'Fredoka', sans-serif;
+	font-size: 18px;
+	padding: 14px 32px;
+	border-radius: 50px;
+}
+
+.hero-btn:hover {
+	background-color: #EFFCD9;
+	color: #0B0B0B;
+}
+
+/* Video credit, bottom right */
+.hero-credit {
+	position: absolute;
+	right: 32px;
+	bottom: 10px;
+	font-size: 13px;
+	color: #E6E6E6;
+}
+
+/* ---------- Home: features ---------- */
+.section-title {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 36px;
+}
+
+.feature-card {
+	background-color: #EFFCD9;
+	border-radius: 24px;
+	overflow: hidden;
+	padding-bottom: 24px;
+}
+
+.feature-card img {
+	width: 100%;
+	height: 210px;
+	object-fit: cover;
+}
+
+.feature-card h3 {
+	font-family: 'Fredoka', sans-serif;
+	margin: 20px 24px 8px;
+}
+
+.feature-card p {
+	margin: 0 24px 20px;
+}
+
+/* Black outline Open button */
+.card-btn {
+	border: 2px solid #0B0B0B;
+	border-radius: 50px;
+	margin-left: 24px;
+	font-family: 'Fredoka', sans-serif;
+}
+
+/* ---------- Home: stats ---------- */
+.stat-box {
+	background-color: #A0DB7A;
+	border-radius: 20px;
+	padding: 26px;
+	text-align: center;
+}
+
+.stat-box h3 {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 42px;
+}
+
+.stat-box p {
+	margin: 0;
+}
+
+.stat-source {
+	font-size: 13px;
+	color: #555555;
+	margin-top: 10px;
+}
+
+/* ---------- Home: leaderboard preview ---------- */
+.preview-box {
+	background-color: #FBCED7;
+	border-radius: 24px;
+	padding: 30px;
+}
+
+/* White box for each player */
+.player {
+	background-color: #FFFFFF;
+	border-radius: 18px;
+	padding: 16px;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.player p {
+	margin: 0;
+}
+
+/* Black circle with initials */
+.avatar {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	background-color: #0B0B0B;
+	color: #A0DB7A;
+	font-family: 'Fredoka', sans-serif;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.preview-link {
+	display: inline-block;
+	margin-top: 20px;
+	font-family: 'Fredoka', sans-serif;
+	color: #0B0B0B;
+}
+
+/* ---------- Leaderboard: banner ---------- */
+/* Banner box: photo sits behind the title */
+.lb-banner {
+	position: relative;
+	height: 300px;
+	padding: 0;
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* Photo fills the whole banner */
+.lb-banner-img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* White title box in the middle */
+.lb-title {
+	position: relative;
+	background-color: #FFFFFF;
+	border-radius: 22px;
+	padding: 22px 44px;
+	text-align: center;
+}
+
+.lb-title h1 {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 46px;
+	margin: 0;
+}
+
+.lb-title p {
+	margin: 6px 0 0;
+}
+
+/* Photo credit, bottom right */
+.lb-credit {
+	position: absolute;
+	right: 24px;
+	bottom: 4px;
+	font-size: 13px;
+	color: #F2F2F2;
+}
+
+/* ---------- Leaderboard: podium ---------- */
+/* Three places side by side, lined up at the bottom */
+.podium {
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	gap: 20px;
+	text-align: center;
+}
+
+.podium-place {
+	width: 220px;
+}
+
+/* Centre the initials circle */
+.podium-place .avatar {
+	margin: 0 auto 10px;
+}
+
+.podium-block {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 34px;
+	border-radius: 18px 18px 0 0;
+	padding-top: 30px;
+}
+
+/* Different height and colour for each place */
+.podium-first {
+	background-color: #A0DB7A;
+	height: 170px;
+}
+
+.podium-second {
+	background-color: #FBCED7;
+	height: 120px;
+}
+
+.podium-third {
+	background-color: #F79AAE;
+	height: 90px;
+}
+
+/* ---------- Leaderboard: score table ---------- */
+.score-table {
+	max-width: 880px;
+	margin: 0 auto;
+}
+
+/* Green header row */
+.score-table th {
+	background-color: #A0DB7A;
+	font-family: 'Fredoka', sans-serif;
+}
+
+/* Pink on every second row */
+.score-table tbody tr:nth-child(even) td {
+	background-color: #FBCED7;
+}
+
+/* ---------- Leaderboard: join form ---------- */
+.join-form {
+	max-width: 560px;
+	margin: 0 auto;
+	background-color: #EFFCD9;
+	border-radius: 24px;
+	padding: 30px;
+}
+
+/* Red error message under a field */
+.error {
+	color: #B3261E;
+	font-size: 14px;
+}
+
+/* ---------- Mobile: screens 768px and smaller ---------- */
+@media (max-width: 768px) {
+	
+	.hero {
+		height: 480px;
+	}
+
+	.hero-text {
+		padding-top: 60px;
+	}
+
+	.hero-text h1 {
+		font-size: 40px;
+	}
+
+	.hero-text p {
+		font-size: 17px;
+	}
+
+	
+	.feature-card,
+	.stat-box,
+	.player {
+		margin-bottom: 20px;
+	}
+}
+
+
+/* ========== END IQRAM ========== */
+
+
+/* ==========================================================
+   KAWSER
+   ========================================================== */
+/* ==========================================
+   QUIZ PAGE -- Kawser
+   ========================================== */
+
+/* ===== Quiz page -- Kawser ===== */
+
+/* Header (black) with white Fredoka nav links */
+.quiz-page header {
+	background-color: #0B0B0B;
+}
+
+.quiz-page .navbar {
+	background-color: #0B0B0B;
+}
+
+.quiz-page .navbar-brand {
+	font-family: 'Fredoka', sans-serif;
+	color: #FFFFFF;
+}
+
+.quiz-page .nav-link,
+.quiz-page .navbar-nav .nav-link {
+	font-family: 'Fredoka', sans-serif;
+	color: #FFFFFF;
+}
+
+.quiz-page .navbar-nav .nav-link:hover,
+.quiz-page .navbar-nav .nav-link.active {
+	color: #A0DB7A;
+}
+
+/* Banner (rose pink feature section) */
+.quiz-page .banner {
+	background-color: #F79AAE;
+	color: #1E1E1E;
+	text-align: center;
+	padding: 40px 20px;
+}
+
+.quiz-page .banner h1 {
+	font-family: 'Fredoka', sans-serif;
+	color: #1E1E1E;
+}
+
+.quiz-page .banner p {
+	font-family: 'Lora', serif;
+	color: #1E1E1E;
+	margin-bottom: 0;
+}
+
+/* Quiz card (pale green) */
+.quiz-page .quiz-box {
+	background-color: #EFFCD9;
+	max-width: 700px;
+	margin: 40px auto;
+	padding: 30px;
+	border-radius: 16px;
+}
+
+.quiz-page .quiz-box p,
+.quiz-page .quiz-box label {
+	font-family: 'Lora', serif;
+	color: #1E1E1E;
+}
+
+.quiz-page .quiz-box h2 {
+	font-family: 'Fredoka', sans-serif;
+	color: #1E1E1E;
+	margin-bottom: 20px;
+}
+
+/* Question image placeholder */
+.quiz-page .question-image {
+	background-color: #FFFFFF;
+	border: 2px dashed #A0DB7A;
+	border-radius: 12px;
+	height: 200px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 20px;
+}
+
+/* Answer options (light pink list rows) */
+.quiz-page .option {
+	background-color: #FBCED7;
+	font-family: 'Lora', serif;
+	color: #1E1E1E;
+	padding: 12px 16px;
+	margin-bottom: 10px;
+	border-radius: 10px;
+	cursor: pointer;
+}
+
+.quiz-page .option:hover {
+	background-color: #F79AAE;
+}
+
+.quiz-page .option input {
+	margin-right: 10px;
+	accent-color: #0B0B0B;
+}
+
+/* Button (green) */
+.quiz-page .quiz-button {
+	background-color: #A0DB7A;
+	font-family: 'Lora', serif;
+	color: #1E1E1E;
+	border: none;
+	border-radius: 10px;
+	padding: 10px 28px;
+	margin-top: 10px;
+}
+
+.quiz-page .quiz-button:hover {
+	background-color: #8CCB63;
+}
+
+/* Footer (black) */
+.quiz-page footer {
+	background-color: #0B0B0B;
+	font-family: 'Lora', serif;
+	color: #FFFFFF;
+	text-align: center;
+	padding: 20px;
+}
+
+.quiz-page footer p {
+	font-family: 'Lora', serif;
+	color: #FFFFFF;
+	margin: 4px 0;
+}
+/* Navbar alignment */
+
+.quiz-page .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quiz-page .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    margin-left: auto;
+}
+
+.quiz-page .nav-link {
+    padding: 10px 15px;
+}
+/* ========== END QUIZ PAGE -- Kawser ========== */
+.site-logo {
+	height: 50px;
+}
+
+
+/* ========== END KAWSER ========== */
+
+
+/* ==========================================================
+   DAVID
+   ========================================================== */
+
+
+
+/* ========== END DAVID ========== */
